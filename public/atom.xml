@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://valaxy.site/</id>
+    <title>Feather的小站</title>
+    <updated>2025-09-28T09:49:39.838Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <author>
+        <name>Feather_Bird</name>
+        <email>i@valaxy.site</email>
+        <uri>https://valaxy.site</uri>
+    </author>
+    <link rel="alternate" href="https://valaxy.site/"/>
+    <link rel="self" href="https://valaxy.site/atom.xml"/>
+    <subtitle>你好，我是Feather_Bird。
+
+我的技术栈集中于Python(flask, streamlit, gradio, OpenCV, pyautogui)，TCP-UDP-HTTP-HTTPS-MQTT等各种通讯协议，Flutter框架。
+
+正在学习深度学习，研究具身智能领域的机械臂，以Franka Research 3为主要研究对象。期待与你的更多交流，我的邮箱是ss1413043898@gmail.com</subtitle>
+    <logo>https://valaxy.site/valaxy-logo.png</logo>
+    <icon>https://valaxy.site/favicon.svg</icon>
+    <rights>CC BY-NC-SA 4.0 2025 © Feather_Bird</rights>
+    <entry>
+        <title type="html"><![CDATA[2025年最新网易云音乐Ubuntu解决方案]]></title>
+        <id>https://valaxy.site/posts/2025年最新网易云音乐Ubuntu解决方案</id>
+        <link href="https://valaxy.site/posts/2025年最新网易云音乐Ubuntu解决方案"/>
+        <updated>2025-09-28T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<h1>方法1-官方老版本</h1>
+<blockquote>
+<p>简单，按照操作来即可，界面是老版本。对<code>HiDPI</code>支持不好。</p>
+</blockquote>
+<h2>一、安装编译时依赖，结束后可选择卸载</h2>
+<pre><code class="language-bash">sudo apt install gcc</code></pre>
+<br/><p>访问 <a href="https://valaxy.site/posts/2025年最新网易云音乐Ubuntu解决方案" target="_blank">https://valaxy.site/posts/2025年最新网易云音乐Ubuntu解决方案</a> 阅读全文。</p>]]></content>
+        <author>
+            <name>Feather_Bird</name>
+            <email>i@valaxy.site</email>
+            <uri>https://valaxy.site</uri>
+        </author>
+        <published>2025-09-28T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[搜狗输入法Ubuntu解决方案]]></title>
+        <id>https://valaxy.site/posts/搜狗输入法Ubuntu解决方案</id>
+        <link href="https://valaxy.site/posts/搜狗输入法Ubuntu解决方案"/>
+        <updated>2025-09-28T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<h2>安装方法</h2>
+<blockquote>
+<p>前往官方下载页面：[<a href="https://shurufa.sogou.com/linux">https://shurufa.sogou.com/linux</a>](<a href="https://link.zhihu.com/?target=https%3A//shur">https://link.zhihu.com/?target=https%3A//shur</a></p>
+</blockquote>
+<br/><p>访问 <a href="https://valaxy.site/posts/搜狗输入法Ubuntu解决方案" target="_blank">https://valaxy.site/posts/搜狗输入法Ubuntu解决方案</a> 阅读全文。</p>]]></content>
+        <author>
+            <name>Feather_Bird</name>
+            <email>i@valaxy.site</email>
+            <uri>https://valaxy.site</uri>
+        </author>
+        <published>2025-09-28T00:00:00.000Z</published>
+    </entry>
+</feed>
